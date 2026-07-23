@@ -3,77 +3,77 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>kevin aringo· Battle for Health</title>
+  <title>kevin aringo · Battle for Health</title>
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
-  <div class="game-wrapper">
-    <!-- LOBBY SCREEN -->
-    <div id="lobbyScreen" class="lobby-screen">
-      <div class="lobby-content">
-        <h1 class="game-title">🥦 kevin fighter</h1>
-        <h2 class="game-subtitle">⚔️ Battle for Health ⚔️</h2>
-        
-        <div class="lobby-info">
-          <div class="info-card">
-            <h3>🎯 Objective</h3>
-            <p>Defeat unhealthy food enemies using the power of balanced nutrition!</p>
-          </div>
-          <div class="info-card">
-            <h3>🎮 Controls</h3>
-            <div class="controls-grid">
-              <span><kbd>A</kbd><kbd>D</kbd> Move</span>
-              <span><kbd>W</kbd> Jump</span>
-              <span><kbd>F</kbd> Melee Attack</span>
-              <span><kbd>G</kbd> Special Power</span>
-              <span><kbd>Space</kbd> Shoot Gun</span>
-            </div>
-          </div>
-          <div class="info-card">
-            <h3>📊 Features</h3>
-            <ul>
-              <li>✅ Progressive Levels (harder each time)</li>
-              <li>✅ Boss Fights with unique AI</li>
-              <li>✅ Gun weapon (SPACE to shoot)</li>
-              <li>✅ Particle effects & visual feedback</li>
-              <li>✅ Enemy scaling with levels</li>
-            </ul>
+<div class="game-wrapper">
+  <!-- LOBBY SCREEN -->
+  <div id="lobbyScreen" class="lobby-screen">
+    <div class="lobby-content">
+      <h1 class="game-title">🧑‍⚕️ kevin fighter</h1>
+      <h2 class="game-subtitle">⚔️ Battle for Health ⚔️</h2>
+      
+      <div class="lobby-info">
+        <div class="info-card">
+          <h3>🎯 Objective</h3>
+          <p>Defeat unhealthy food enemies using the power of balanced nutrition!</p>
+        </div>
+        <div class="info-card">
+          <h3>🎮 Controls</h3>
+          <div class="controls-grid">
+            <span><kbd>A</kbd><kbd>D</kbd> Move</span>
+            <span><kbd>W</kbd> Jump</span>
+            <span><kbd>F</kbd> Melee Attack</span>
+            <span><kbd>G</kbd> Special Power</span>
+            <span><kbd>Space</kbd> Shoot Gun</span>
           </div>
         </div>
-
-        <button class="btn-start" id="startGameBtn">🎮 START GAME</button>
-        <p class="lobby-version">v2.0 - Healthy Nutrition Wins!</p>
+        <div class="info-card">
+          <h3>📊 Features</h3>
+          <ul>
+            <li>✅ Progressive Levels (harder each time)</li>
+            <li>✅ Boss Fights with unique AI</li>
+            <li>✅ Realistic Gun (SPACE to shoot)</li>
+            <li>✅ Human Character with gun</li>
+            <li>✅ Enemy scaling with levels</li>
+          </ul>
+        </div>
       </div>
-    </div>
 
-    <!-- GAME SCREEN -->
-    <div id="gameScreen" style="display: none;">
-      <canvas id="gameCanvas" width="800" height="500"></canvas>
-
-      <div class="ui-panel">
-        <div class="health-bar">
-          🛡️ <span class="health-fill"><span id="healthIndicator" style="width: 100%"></span></span>
-          <span id="healthText" class="badge">100%</span>
-        </div>
-
-        <div class="level-display">
-          <span>Level: <span id="levelDisplay">1</span></span>
-        </div>
-
-        <div class="controls">
-          <span><kbd>A</kbd><kbd>D</kbd> move</span>
-          <span><kbd>W</kbd> jump</span>
-          <span><kbd>F</kbd> melee</span>
-          <span><kbd>G</kbd> special</span>
-          <span><kbd>Space</kbd> shoot</span>
-        </div>
-
-        <button class="btn-reset" id="resetButton">⟳ fresh fight</button>
-        <button class="btn-menu" id="menuButton">🏠 Menu</button>
-      </div>
+      <button class="btn-start" id="startGameBtn">🎮 START GAME</button>
+      <p class="lobby-version">v2.0 - Healthy Nutrition Wins!</p>
     </div>
   </div>
 
-  <script src="game.js"></script>
+  <!-- GAME SCREEN -->
+  <div id="gameScreen" style="display: none;">
+    <canvas id="gameCanvas" width="800" height="500"></canvas>
+
+    <div class="ui-panel">
+      <div class="health-bar">
+        🛡️ <span class="health-fill"><span id="healthIndicator" style="width: 100%"></span></span>
+        <span id="healthText" class="badge">100%</span>
+      </div>
+
+      <div class="level-display">
+        <span>Level: <span id="levelDisplay">1</span></span>
+      </div>
+
+      <div class="controls">
+        <span><kbd>A</kbd><kbd>D</kbd> move</span>
+        <span><kbd>W</kbd> jump</span>
+        <span><kbd>F</kbd> melee</span>
+        <span><kbd>G</kbd> special</span>
+        <span><kbd>Space</kbd> shoot</span>
+      </div>
+
+      <button class="btn-reset" id="resetButton">⟳ fresh fight</button>
+      <button class="btn-menu" id="menuButton">🏠 Menu</button>
+    </div>
+  </div>
+</div>
+
+<script src="game.js"></script>
 </body>
 </html>
